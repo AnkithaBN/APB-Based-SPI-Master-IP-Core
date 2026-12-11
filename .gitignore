@@ -1,0 +1,9 @@
+sim/work/
+sim/covhtmlreport/
+sim/*.qdb
+sim/*.qpg
+sim/*.qtl
+sim/*.log
+*.wlf
+*.vstf
+transcript
