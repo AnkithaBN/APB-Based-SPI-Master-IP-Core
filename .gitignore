@@ -18,3 +18,6 @@ transcript
 *.ucdb
 work/
 *cov*/
+
+sim/test3.log
+sim/modelsim.ini
