@@ -1,0 +1,2 @@
+var g_data = {"18":{"st":"inst","pa":0,"n":"/apb_spi_pkg","l":"SystemVerilog","sn":3,"du":{"n":"work.apb_spi_pkg","s":3,"b":1},"bc":[{"n":"apb_spi_pkg","s":18,"z":1}],"loc":{"cp":86.59,"data":{"gb":[23,18,1],"cvpc":[14,1],"g":[2,73.18,1],"a":[7,7,1]}}},"3":{"st":"du","pa":0,"n":"work.apb_spi_pkg","l":"SystemVerilog","sn":3,"one_inst":18,"loc":{"cp":86.59,"data":{"gb":[23,18,1],"cvpc":[14,1],"g":[2,73.18,1],"a":[7,7,1]}}}};
+processSummaryData(g_data);
