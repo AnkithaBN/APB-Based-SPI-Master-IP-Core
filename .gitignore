@@ -7,3 +7,14 @@ sim/*.log
 *.wlf
 *.vstf
 transcript
+*.html
+*.css
+*.js
+*.svg
+*.qdb
+*.qpg
+*.qtl
+*.log
+*.ucdb
+work/
+*cov*/
